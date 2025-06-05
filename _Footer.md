@@ -9,7 +9,7 @@ Breadboard
 Resistors
 ![IMG_20250425_090406](https://github.com/user-attachments/assets/c0bbd9e6-02d8-4eca-9ad5-ed563fb69495)
 
-DC servo mootor
+Micro servo 
 ![IMG_20250425_090307](https://github.com/user-attachments/assets/d27d5246-4859-49a9-b2a9-028ed4a7af66)
 
 9V battery
