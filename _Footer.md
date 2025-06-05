@@ -1,4 +1,4 @@
-Arduino komponendid
+ Arduino komponendid
 
 Arduino uno board
 ![IMG_20250425_090227](https://github.com/user-attachments/assets/4115eae1-ba2d-4380-81a3-603fbd9b746f)
@@ -29,3 +29,13 @@ Tilt switch
 
 Capacitor
 ![IMG_20250425_090633](https://github.com/user-attachments/assets/77a0667e-25eb-41ed-bf2f-6a95f112e894)
+
+USB-B
+![IMG_20250425_090920](https://github.com/user-attachments/assets/6373e6f6-1155-48b2-96e4-77bbf82da690)
+
+Wires
+![IMG_20250425_090446](https://github.com/user-attachments/assets/be33fff8-a36c-4a6a-a88a-aa42bc81d7bb)
+
+Photoresistor
+![IMG_20250425_090410](https://github.com/user-attachments/assets/43170f5f-abc6-45ed-b62b-bfe469fdc078)
+
