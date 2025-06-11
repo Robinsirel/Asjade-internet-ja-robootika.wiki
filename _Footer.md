@@ -2,7 +2,7 @@
 
 1. Arduino uno board
 
-Arduino on mikrokontroller
+Arduino on mikrokontroller, see töötleb andmeid ja juhib seadmeid.
 ![IMG_20250425_090227](https://github.com/user-attachments/assets/4115eae1-ba2d-4380-81a3-603fbd9b746f)
 
 2. Breadboard
