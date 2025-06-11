@@ -27,12 +27,12 @@ Annab lisa voolu suurtematele asjadele N:(DC Mootor)
 
 6. Pushbutton
 
-Saadab elektrisignaali kui seda vajutad.
+Sulgeb või avab elektrilise voolu.
 ![IMG_20250425_090608](https://github.com/user-attachments/assets/ae65835f-90da-4690-8c4c-e89026afc9fc)
 
 7. LC screen
 
-Loob ekraanil pilte.
+Loob ekraanil tekste.
 ![IMG_20250425_090905](https://github.com/user-attachments/assets/8a8d0460-5a6e-421b-b2be-520d0b8a10e1)
 
 8. Led lamps
