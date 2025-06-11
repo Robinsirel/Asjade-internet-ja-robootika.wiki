@@ -7,12 +7,12 @@ Arduino on mikrokontroller, see töötleb andmeid ja juhib seadmeid.
 
 2. Breadboard
 
-Breadboardi kasutatakse ajutiste ahelate ehitamiseks
+Breadboardi kasutatakse ajutiste ahelate ehitamiseks.
 ![IMG_20250425_090229](https://github.com/user-attachments/assets/aa236e4c-cb7c-4464-ad42-62fe39cb6f9c)
 
 3. Takistid
 
-Piiravad elekrtivoolu
+Piiravad elekrtivoolu.
 ![IMG_20250425_090406](https://github.com/user-attachments/assets/c0bbd9e6-02d8-4eca-9ad5-ed563fb69495)
 
 4. Micro servo 
@@ -52,12 +52,12 @@ Salvestab ja vabastab elektrit ahelas.
 
 11. USB-B
 
-Ühendab arvuti arduinoga
+Ühendab arvuti arduinoga.
 ![IMG_20250425_090920](https://github.com/user-attachments/assets/6373e6f6-1155-48b2-96e4-77bbf82da690)
 
 12. Juhtmed
 
-Juhivad elektrivoolu
+Juhivad elektrivoolu.
 ![IMG_20250425_090446](https://github.com/user-attachments/assets/be33fff8-a36c-4a6a-a88a-aa42bc81d7bb)
 
 13. Valgustundlik takisti
@@ -67,7 +67,7 @@ Näitab, kas on valgust või mitte ja mõõdab valguse intensiivsust.
 
 14. Piezo
 
-Väike kõristi, mis piniseb
+Väike kõristi, mis piniseb.
 ![Screenshot 2025-06-05 212217](https://github.com/user-attachments/assets/9360b43f-8fd8-47dc-9b82-1176dc504e3f)
 
 15. DC Mootor
