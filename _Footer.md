@@ -40,12 +40,12 @@ Loob ekraanil pilte.
 Lähevad põlema kui saavad pinget.
 ![IMG_20250425_090537](https://github.com/user-attachments/assets/0425d538-7d55-40c7-9eb6-af53ac46bd44)
 
-9. Tilt switch
+9. Kallutamis lüliti
 
 Andur, mis tuvastab muutuseid selle kaldenurgas.
 ![IMG_20250425_090517](https://github.com/user-attachments/assets/3cd41fd9-e9af-4a43-883b-2da8edc9ddb1)
 
-10. Capacitor
+10. Kondensaator
 
 Salvestab ja vabastab elektrit ahelas.
 ![IMG_20250425_090633](https://github.com/user-attachments/assets/77a0667e-25eb-41ed-bf2f-6a95f112e894)
@@ -55,12 +55,12 @@ Salvestab ja vabastab elektrit ahelas.
 Ühendab arvuti arduinoga
 ![IMG_20250425_090920](https://github.com/user-attachments/assets/6373e6f6-1155-48b2-96e4-77bbf82da690)
 
-12. Wires
+12. Juhtmed
 
 Juhivad elektrivoolu
 ![IMG_20250425_090446](https://github.com/user-attachments/assets/be33fff8-a36c-4a6a-a88a-aa42bc81d7bb)
 
-13. Photoresistor
+13. Valgustundlik takisti
 
 Näitab, kas on valgust või mitte ja mõõdab valguse intensiivsust.
 ![IMG_20250425_090410](https://github.com/user-attachments/assets/43170f5f-abc6-45ed-b62b-bfe469fdc078)
